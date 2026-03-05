@@ -1,0 +1,50 @@
+/* ── Upload Page ── */
+.upload-success {
+  margin-top: 24px;
+  padding: 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.success-icon {
+  color: var(--accent-400);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.upload-success h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.upload-success p {
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+}
+
+.upload-success-actions {
+  display: flex;
+  gap: 10px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .upload-success {
+    flex-direction: column;
+  }
+
+  .upload-success-actions {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .upload-success-actions .btn-primary,
+  .upload-success-actions .btn-secondary {
+    flex: 1;
+    justify-content: center;
+  }
+}

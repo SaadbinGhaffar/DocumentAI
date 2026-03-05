@@ -1,0 +1,50 @@
+/* ── Documents Page ── */
+.docs-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.docs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.docs-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 32px;
+  gap: 16px;
+  color: var(--text-muted);
+}
+
+.docs-deleting-overlay {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  z-index: 1000;
+}
+
+@media (max-width: 768px) {
+  .docs-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .docs-grid {
+    grid-template-columns: 1fr;
+  }
+}
